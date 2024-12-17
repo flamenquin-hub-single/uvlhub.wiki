@@ -8,21 +8,21 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [García de Tejada Delgado, José](https://github.com/JoseGTD) | 10 |
-| [Graván Bru, Víctor](https://github.com/vicgrabru) | 9 |
-| [Guedes Preciados, Daniel](https://github.com/Danguepre) | 9 |
-| [Montalbán Martín, Raúl](https://github.com/raumonmar1) | 8 |
-| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | 9 |
+| [Graván Bru, Víctor](https://github.com/vicgrabru) | [1-10] |
+| [Guedes Preciados, Daniel](https://github.com/Danguepre) | [1-10] |
+| [Montalbán Martín, Raúl](https://github.com/raumonmar1) | [1-10] |
+| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | [1-10 |
 
 ### Indicadores del proyecto
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[García de Tejada Delgado, José](https://github.com/JoseGTD) | 55 | 22 | 1763 | 6 | [#14](https://github.com/flamenquin-hub-single/uvlhub/issues/14), [#26](https://github.com/flamenquin-hub-single/uvlhub/issues/26), [#28](https://github.com/flamenquin-hub-single/uvlhub/issues/28), [#38](https://github.com/flamenquin-hub-single/uvlhub/issues/38), [#45](https://github.com/flamenquin-hub-single/uvlhub/issues/45) | Upload, analyse and repair UVL, Fakenodo
-[Graván Bru, Víctor](https://github.com/vicgrabru) | 43 | 42 | 786 | 6 | [#3](https://github.com/flamenquin-hub-single/uvlhub/issues/3), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#10](https://github.com/flamenquin-hub-single/uvlhub/issues/10), [#16](https://github.com/flamenquin-hub-single/uvlhub/issues/16), [#18](https://github.com/flamenquin-hub-single/uvlhub/issues/18), [#24](https://github.com/flamenquin-hub-single/uvlhub/issues/24) | Export dataset bibtex
-[Guedes Preciados, Daniel](https://github.com/Danguepre) | 45 | 12 | 853  | 10 | [#4](https://github.com/flamenquin-hub-single/uvlhub/issues/4), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#24](https://github.com/flamenquin-hub-single/uvlhub/issues/24) | Advanced filtering
-[Montalbán Martín, Raúl](https://github.com/raumonmar1) | 50 | 18 | 972 | 0 | [#2](https://github.com/flamenquin-hub-single/uvlhub/issues/2), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#20](https://github.com/flamenquin-hub-single/uvlhub/issues/20), [#22](https://github.com/flamenquin-hub-single/uvlhub/issues/22), [#28](https://github.com/flamenquin-hub-single/uvlhub/issues/28), [#31](https://github.com/flamenquin-hub-single/uvlhub/issues/31), [#41](https://github.com/flamenquin-hub-single/uvlhub/issues/41) | Download in different formats
-[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 48 | 29 | 877 | 6 | [#5](https://github.com/flamenquin-hub-single/uvlhub/issues/5), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#10](https://github.com/flamenquin-hub-single/uvlhub/issues/10), [#23](https://github.com/flamenquin-hub-single/uvlhub/issues/23), [#41](https://github.com/flamenquin-hub-single/uvlhub/issues/41), [#45](https://github.com/flamenquin-hub-single/uvlhub/issues/45) | Sync with github
-**TOTAL** | 241 | 123 | 5251 | 0 | 18 | Descripción breve 
+[García de Tejada Delgado, José](https://github.com/JoseGTD) | 0 | 22 | 1763 | 6 | [#14](https://github.com/flamenquin-hub-single/uvlhub/issues/14), [#26](https://github.com/flamenquin-hub-single/uvlhub/issues/26), [#28](https://github.com/flamenquin-hub-single/uvlhub/issues/28), [#38](https://github.com/flamenquin-hub-single/uvlhub/issues/38) | Upload, analyse and repair UVL, Fakenodo
+[Graván Bru, Víctor](https://github.com/vicgrabru) | 0 | 42 | 786 | 6 | [#3](https://github.com/flamenquin-hub-single/uvlhub/issues/3), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#10](https://github.com/flamenquin-hub-single/uvlhub/issues/10), [#16](https://github.com/flamenquin-hub-single/uvlhub/issues/16), [#18](https://github.com/flamenquin-hub-single/uvlhub/issues/18), [#24](https://github.com/flamenquin-hub-single/uvlhub/issues/24) | Export dataset bibtex
+[Guedes Preciados, Daniel](https://github.com/Danguepre) | 0 | 12 | 853  | 10 | [#4](https://github.com/flamenquin-hub-single/uvlhub/issues/4), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#24](https://github.com/flamenquin-hub-single/uvlhub/issues/24) | Advanced filtering
+[Montalbán Martín, Raúl](https://github.com/raumonmar1) | 0 | 18 | 972 | 0 | [#2](https://github.com/flamenquin-hub-single/uvlhub/issues/2), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#20](https://github.com/flamenquin-hub-single/uvlhub/issues/20), [#22](https://github.com/flamenquin-hub-single/uvlhub/issues/22), [#28](https://github.com/flamenquin-hub-single/uvlhub/issues/28), [#31](https://github.com/flamenquin-hub-single/uvlhub/issues/31), [#41](https://github.com/flamenquin-hub-single/uvlhub/issues/41) | Download in different formats
+[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 29 | 877 | 6 | [#5](https://github.com/flamenquin-hub-single/uvlhub/issues/5), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#23](https://github.com/flamenquin-hub-single/uvlhub/issues/23), [#41](https://github.com/flamenquin-hub-single/uvlhub/issues/41), [#45](https://github.com/flamenquin-hub-single/uvlhub/issues/45), [#31](https://github.com/flamenquin-hub-single/uvlhub/issues/31) | Sync with github
+**TOTAL** | 0 | 123 | 5251 | 0 | 18 | Descripción breve 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 El proyecto UVLHub tiene como objetivo principal la creación de un repositorio centralizado para organizar y gestionar archivos con extensión .uvl. Estos archivos, en formato Universal Verification Language (UVL), permiten definir y verificar el comportamiento de sistemas en desarrollo, facilitando su análisis, reparación y exportación.
@@ -112,7 +112,19 @@ El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del
 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+El entorno de desarrollo contempla los instrumentos de software que se han utilizado durante el desarrollo de las features asociadas al proyecto. El entorno de desarrollo se compone de los siguientes elementos:
+- Ubuntu 24.04.1 LTS: Sistema operativo principal de desarrollo. La instalación del mismo no ha seguido ninguna consigna especial; Un miembro lo ha instalado en un disco duro externo, mientras que el resto han realizado una partición de disco en el disco duro de su sistema operativo personal.
+- Github: Sistema de gestión de versionado basado en Git. Esta pieza de software se ha configurado localmente con el uso de SSH y el repositorio principal de trabajo del grupo de desarrollo ha estado localizado en el propio Github.
+- Vscode: IDE principal de desarrollo del grupo; La instalación ha sido libre, principalmente yendo a la propia página de vscode y descargando el paquete comprimido para Debian/Ubuntu
+- Nvim 0.10.2: Editor de texto secundario basado en vim. Su instalación se realiza desde la propia terminal de ubuntu (snap install nvim); Uno de los miembros del equipo de desarrollo lo ha usado como herramienta de edición de código principal
+- Firefox 133.0.3: Entorno de pruebas del frontend. Su instalación se puede realizar desde terminal o descargando el paquete relacionado desde la página oficial de firefox, se ha usado como buscador web para el desarrollo del proyecto.
+- Chrome 131.0.6778.139: Entorno de pruebas del frontend junto con Firefox. Su instalación se ha realizado desde la propia wiki de egc. Junto con firefox, se ha usado como buscador web para el desarrollo del proyecto, y como principal web para los tests de selenium.
+- Python 3.12: Lenguaje de programación principal del proyecto (backend). Se ha instalado desde terminal y se ha utilizado para instalar las dependencias necesarias e interpretar el código del proyecto.
+- Render: Servicio gratuito de despliegue de servicios web, se ha utilizado para configurar los despliegues de uvlhub y fakenodo (en servicios web separados) Y para continuar la integración continua (despliegue automático ante cambios al repositorio).
+- Filess: Servicio gratuito de hosteo de bases de datos. Se ha utilizado para hostear la base de datos del despliegue en render, utilizando el tutorial de la propia wiki de uvlhub.
+- Docker: Servicio de dockerizado de sistemas de software para su fácil despliegue en distintos sistemas hardware y/o servicios. Se ha hecho uso del mismo para el despliegue de uvlhub en render.
+
 
 ### Ejercicio de propuesta de cambio
 Primero se crea la issue en github en la que se detalle el cambio, según la plantilla, se establecen las etiquetas de prioridad y de tipo del cambio y se añadide a la plantilla de proyect ofrecida por github. Después se crea la rama, se hace un git pull desde local y nos movemos a la rama creada con el comando git checkout nombre-de-la-rama. Tras esto, se realiza el cambio en el html cambiando el texto, y se realiza el commit y se pushea con los comandos:

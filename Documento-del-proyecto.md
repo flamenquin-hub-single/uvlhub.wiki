@@ -44,7 +44,7 @@ El sistema creado se especializa en gestionar y procesar datasets, brindando nue
 
 - Sincronizar con github: Los datasets y modelos podrán ser subidos desde uvlhub a github.
 - Subir, analizar y reparar UVL: Herramienta para subir, analizar y reparar los modelos UVL.
-- Filtros avanzados:
+- Filtros avanzados: Implementación de filtros personalizados aplicados a los datasets con el fin de buscar en función de los archivos .uvl que contiene cada uno.
 - Descargar en diferentes formatos: Ahora los datasets podrán ser descargados en diferentes formatos.
 - Exportar dataset a bibtex: Los datasets podrán ser exportados a bibtex.
 - Fakenodo: Una api falsa para reemplazar el endpoint de las peticiones a Zenodo

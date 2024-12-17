@@ -105,7 +105,13 @@ El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Primero se crea la issue en github en la que se detalle el cambio, según la plantilla, se establecen las etiquetas de prioridad y de tipo del cambio y se añadide a la plantilla de proyect ofrecida por github. Después se crea la rama, se hace un git pull desde local y nos movemos a la rama creada con el comando git checkout nombre-de-la-rama. Tras esto, se realiza el cambio en el html cambiando el texto, y se realiza el commit y se pushea con los comandos:
+- git add . 
+- git commit -m "Mensaje de commit"  
+- git push origin mi-rama
+Se crea la pull request para fusionar los cambios de la rama creada a la rama develop, esta es revisada para detectar posibles fallos antes de llevar los cambios a la rama develop, y se repite este paso para llevar los cambios desde develop a main.
+A través de estos pasos tendríamos que pasar la issue creada al comienzo del estado ToDo a in progress cuando se estaba realizando, posteriormente a in review, cuando la pull request estaba siendo realizada, después a in develop cuando se encontraba en esta rama y por último a Done cuando esta se encontrase en main
+Tras esto se actualizaría la release dándole una nueva versión al producto
 
 ### Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega

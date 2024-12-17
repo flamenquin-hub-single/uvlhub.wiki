@@ -72,9 +72,9 @@ Seguimos conventional commits y además usamos un workflow que compruebe la vali
 
 El versionado del repositorio principal siguió el formato X.Y.Z:
 
-X: nuevas funcionalidades o grandes cambios
-Y: aumenta cuando hay cambios menores en funcionalidad
-Z: aumenta cuando hay cambios menores, pero no cambia la funcionalidad
+- X: nuevas funcionalidades o grandes cambios
+- Y: aumenta cuando hay cambios menores en funcionalidad
+- Z: aumenta cuando hay cambios menores, pero no cambia la funcionalidad
 
 
 ### Pruebas e Integración Continua

@@ -95,10 +95,10 @@ El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del
 
 
 ### Herramientas Utilizadas
-Editor: Visual Studio Code.
-Automatización: Workflows de GitHub Actions.
-Despliegue: Render.
-Comunicación: WhatsApp y Discord.
+- Editor: Visual Studio Code.
+- Automatización: Workflows de GitHub Actions.
+- Despliegue: Render.
+- Comunicación: WhatsApp y Discord.
 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)

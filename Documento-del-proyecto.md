@@ -67,7 +67,7 @@ Esta arquitectura modular permite que cada componente del sistema se enfoque en 
 ## Visión global del proceso de desarrollo
 
 ### Metodología y Organización del Trabajo
-Utlizamos un tablero en el que se clasifica cada issue y se gestiona según la "Política de Issues", garantizando una estructura clara para identificar prioridades y estados. Los estados principales del tablero fueron:
+Utlizamos un tablero en el que se clasifica cada issue y se gestiona, garantizando una estructura clara para identificar prioridades y estados. Los estados principales del tablero fueron:
 
 - ToDo: Tareas programadas pero aún no iniciadas.
 - In Progress: Tareas en desarrollo.

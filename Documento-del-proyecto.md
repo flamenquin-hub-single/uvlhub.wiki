@@ -65,6 +65,13 @@ Utlizamos un tablero en el que se clasifica cada issue y se gestiona según la "
 - In develop: Tareas en la rama de desarrollo.
 - Done: Tareas finalizadas y issues cerradas.
 
+Además, se usarán las siguientes etiquetas de github para clasificar las issues:
+- bug: para las issues relacionadas con errores que haya que arreglar.
+- enhancement: para las issues relacionadas con implementar un WI.
+- documentation: para las issues de documentación.
+- misc: para las issues que no pertenecen a ninguna de las otras categorías.
+Las issues tendrán la etiqueta de “unassigned” hasta que se asignen a alguien.
+
 ### Gestión del Código y Control de Versiones
 Seguimos conventional commits y además usamos un workflow que compruebe la validez del mensaje de commit. Estas han sido las directrices a seguir por el equipo de desarrollo en cuanto a commits:
 - Los commits seguirán la estructura [feat/fix/docs/style/refactor/test/chore] (funcion): [descripción del commit]

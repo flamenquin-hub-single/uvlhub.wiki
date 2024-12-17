@@ -47,6 +47,7 @@ El sistema creado se especializa en gestionar y procesar datasets, brindando nue
 - Filtros avanzados:
 - Descargar en diferentes formatos: Ahora los datasets podrán ser descargados en diferentes formatos.
 - Exportar dataset a bibtex: Los datasets podrán ser exportados a bibtex.
+- Fakenodo: Una api falsa para reemplazar el endpoint de las peticiones a Zenodo
 
 Este sistema está diseñado con una arquitectura modular que organiza sus componentes en diferentes capas y subsistemas interconectados:
 

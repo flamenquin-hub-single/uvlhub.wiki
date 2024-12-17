@@ -8,10 +8,10 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [García de Tejada Delgado, José](https://github.com/JoseGTD) | 10 |
-| [Graván Bru, Víctor](https://github.com/vicgrabru) | [1-10] |
-| [Guedes Preciados, Daniel](https://github.com/Danguepre) | [1-10] |
-| [Montalbán Martín, Raúl](https://github.com/raumonmar1) | [1-10] |
-| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | [1-10 |
+| [Graván Bru, Víctor](https://github.com/vicgrabru) | 9 |
+| [Guedes Preciados, Daniel](https://github.com/Danguepre) | 9 |
+| [Montalbán Martín, Raúl](https://github.com/raumonmar1) | 8 |
+| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | 8 |
 
 ### Indicadores del proyecto
 

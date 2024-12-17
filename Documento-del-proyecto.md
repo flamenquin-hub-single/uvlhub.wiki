@@ -111,7 +111,7 @@ El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del
 - Comunicación: WhatsApp y Discord.
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 
 El entorno de desarrollo contempla los instrumentos de software que se han utilizado durante el desarrollo de las features asociadas al proyecto. El entorno de desarrollo se compone de los siguientes elementos:
 - Ubuntu 24.04.1 LTS: Sistema operativo principal de desarrollo. La instalación del mismo no ha seguido ninguna consigna especial; Un miembro lo ha instalado en un disco duro externo, mientras que el resto han realizado una partición de disco en el disco duro de su sistema operativo personal.

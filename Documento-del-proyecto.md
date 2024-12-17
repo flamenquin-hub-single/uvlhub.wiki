@@ -170,3 +170,5 @@ Esto es un ejemplo de ruta para lanzarlo en localhost:
 
 Homepage URL: http://localhost:5000/gitlogin
 Authorization callback URL: [http://localhost:5000](http://localhost:5000/gitlogin)/
+
+¡Ojo! con esta URL de ejemplo, no funcionaría si accedemos a uvlhub desde http://127.0.0.1:5000.

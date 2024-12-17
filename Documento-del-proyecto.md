@@ -59,11 +59,11 @@ Esta arquitectura modular permite que cada componente del sistema se enfoque en 
 ### Metodología y Organización del Trabajo
 Utlizamos un tablero en el que se clasifica cada issue y se gestiona según la "Política de Issues", garantizando una estructura clara para identificar prioridades y estados. Los estados principales del tablero fueron:
 
-ToDo: Tareas programadas pero aún no iniciadas.
-In Progress: Tareas en desarrollo.
-In Review: Tareas que necesitan ser revisadas y aprobadas.
-In develop: Tareas en la rama de desarrollo.
-Done: Tareas finalizadas y issues cerradas.
+- ToDo: Tareas programadas pero aún no iniciadas.
+- In Progress: Tareas en desarrollo.
+- In Review: Tareas que necesitan ser revisadas y aprobadas.
+- In develop: Tareas en la rama de desarrollo.
+- Done: Tareas finalizadas y issues cerradas.
 
 ### Gestión del Código y Control de Versiones
 Seguimos conventional commits y además usamos un workflow que compruebe la validez del mensaje de commit. Estas han sido las directrices a seguir por el equipo de desarrollo en cuanto a commits:

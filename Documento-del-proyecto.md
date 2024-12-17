@@ -17,11 +17,11 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[García de Tejada Delgado, José](https://github.com/JoseGTD) | 0 | 22 | 1763 | 0 | 0 | Descripción breve del Work Item 
+[García de Tejada Delgado, José](https://github.com/JoseGTD) | 0 | 22 | 1763 | 0 | [#14](https://github.com/flamenquin-hub-single/uvlhub/issues/14), [#26](https://github.com/flamenquin-hub-single/uvlhub/issues/26), [#28](https://github.com/flamenquin-hub-single/uvlhub/issues/28), [#38](https://github.com/flamenquin-hub-single/uvlhub/issues/38) | Descripción breve del Work Item 
 [Graván Bru, Víctor](https://github.com/vicgrabru) | 0 | 42 | 786 | 6 | [#3](https://github.com/flamenquin-hub-single/uvlhub/issues/3), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#10](https://github.com/flamenquin-hub-single/uvlhub/issues/10), [#16](https://github.com/flamenquin-hub-single/uvlhub/issues/16), [#18](https://github.com/flamenquin-hub-single/uvlhub/issues/18), [#24](https://github.com/flamenquin-hub-single/uvlhub/issues/24) | Descripción breve del Work Item 
 [Guedes Preciados, Daniel](https://github.com/Danguepre) | 0 | 12 | 853  | 0 | [#4](https://github.com/flamenquin-hub-single/uvlhub/issues/4), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#24](https://github.com/flamenquin-hub-single/uvlhub/issues/24) | Descripción breve del Work Item 
 [Montalbán Martín, Raúl](https://github.com/raumonmar1) | 0 | 18 | 972 | 0 | 0 | Descripción breve del Work Item 
-[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 29 | 877 | 6 | [#5](https://github.com/flamenquin-hub-single/uvlhub/issues/5), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#23](https://github.com/flamenquin-hub-single/uvlhub/issues/23), [#41](https://github.com/flamenquin-hub-single/uvlhub/issues/41), | Descripción breve del Work Item 
+[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 29 | 877 | 6 | [#5](https://github.com/flamenquin-hub-single/uvlhub/issues/5), [#6](https://github.com/flamenquin-hub-single/uvlhub/issues/6), [#23](https://github.com/flamenquin-hub-single/uvlhub/issues/23), [#41](https://github.com/flamenquin-hub-single/uvlhub/issues/41) | Descripción breve del Work Item 
 **TOTAL** | 0 | 0 | 0 | 0 | 0 | Descripción breve 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)

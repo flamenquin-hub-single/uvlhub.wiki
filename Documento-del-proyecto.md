@@ -56,12 +56,12 @@ Esta arquitectura modular permite que cada componente del sistema se enfoque en 
 
 ## Visión global del proceso de desarrollo
 
-Metodología y Organización del Trabajo
-Utilizamos Zenhub integrado con GitHub para organizar el flujo de trabajo, siguiendo un enfoque basado en un tablero Kanban. Las issues las clasificamos y gestionamos según la "Política de Issues", garantizando una estructura clara para identificar prioridades y estados. Los estados principales del tablero fueron:
+### Metodología y Organización del Trabajo
+Utlizamos un tablero en el que se clasifica cada issue y se gestiona según la "Política de Issues", garantizando una estructura clara para identificar prioridades y estados. Los estados principales del tablero fueron:
 
 ToDo: Tareas programadas pero aún no iniciadas.
 In Progress: Tareas en desarrollo.
-In Review: Tareas en proceso de prueba y revisión.
+In Review: Tareas que necesitan ser revisadas y aprobadas.
 In develop: Tareas en la rama de desarrollo.
 Done: Tareas finalizadas y issues cerradas.
 
@@ -81,7 +81,7 @@ El versionado del repositorio principal siguió el formato X.Y.Z:
 El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del software, asegurando que en los workflows se ejecutarán las pruebas de cobertura además de las pruebas unitarias, añadiendo más información sobre la calidad del código y mejorando por tanto la integración continua.
 
 
-Herramientas Utilizadas
+### Herramientas Utilizadas
 Editor: Visual Studio Code.
 Automatización: Workflows de GitHub Actions.
 Despliegue: Render.

@@ -11,7 +11,7 @@
 | [Graván Bru, Víctor](https://github.com/vicgrabru) | 9 |
 | [Guedes Preciados, Daniel](https://github.com/Danguepre) | 9 |
 | [Montalbán Martín, Raúl](https://github.com/raumonmar1) | 8 |
-| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | 8 |
+| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | 9 |
 
 ### Indicadores del proyecto
 

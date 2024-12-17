@@ -83,6 +83,12 @@ El versionado del repositorio principal siguió el formato X.Y.Z:
 - Y: aumenta cuando hay cambios menores en funcionalidad
 - Z: aumenta cuando hay cambios menores, pero no cambia la funcionalidad
 
+La política de ramas a seguir por el equipo de desarrollo ha sido la siguiente:
+
+- Rama main para desplegar
+- Rama develop para ir haciendo merge antes de subir a main
+- Cada pull request debe ser revisada y aceptada por 2 personas que no sean la que haya creado la pull request (excepto cambios pequeños, y las de develop a main siempre requieren revisión de 2 personas)
+
 
 ### Pruebas e Integración Continua
 El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del software, asegurando que en los workflows se ejecutarán las pruebas de cobertura además de las pruebas unitarias, añadiendo más información sobre la calidad del código y mejorando por tanto la integración continua.

@@ -137,7 +137,7 @@ A través de estos pasos tendríamos que pasar la issue creada al comienzo del e
 Tras esto se actualizaría la release dándole una nueva versión al producto
 
 ### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+La implementación de un flujo de trabajo basado en CI/CD ha sido clave para garantizar la integración y entrega continua del software, asegurando un desarrollo eficiente y estable. La combinación de workflows automatizados en GitHub Actions, pruebas automatizadas y despliegues en Render ha permitido detectar errores de manera temprana y mantener la calidad del código en cada etapa. Además, la estricta gestión de versiones y las convenciones de commits han facilitado un control transparente y organizado del proceso, optimizando la colaboración dentro del equipo.
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/flamenquin-hub-single/uvlhub) 

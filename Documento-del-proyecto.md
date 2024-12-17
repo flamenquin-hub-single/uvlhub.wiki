@@ -136,9 +136,37 @@ Se crea la pull request para fusionar los cambios de la rama creada a la rama de
 A través de estos pasos tendríamos que pasar la issue creada al comienzo del estado ToDo a in progress cuando se estaba realizando, posteriormente a in review, cuando la pull request estaba siendo realizada, después a in develop cuando se encontraba en esta rama y por último a Done cuando esta se encontrase en main
 Tras esto se actualizaría la release dándole una nueva versión al producto
 
-### Conclusiones
+## Conclusiones
 La implementación de un flujo de trabajo basado en CI/CD ha sido clave para garantizar la integración y entrega continua del software, asegurando un desarrollo eficiente y estable. La combinación de workflows automatizados en GitHub Actions, pruebas automatizadas y despliegues en Render ha permitido detectar errores de manera temprana y mantener la calidad del código en cada etapa. Además, la estricta gestión de versiones y las convenciones de commits han facilitado un control transparente y organizado del proceso, optimizando la colaboración dentro del equipo.
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/flamenquin-hub-single/uvlhub) 
 * [sistema desplegado](https://uvlhub-josgardel8.onrender.com/) 
+
+
+## Información necesaria WIs
+### Sync with github
+
+Este WI tiene 2 consideraciones necesarias a explicar para su correcto funcionamiento:
+
+Para lanzar en local la aplicación se requerirá de permisos de administrador para su correcto funcionamiento, esto solamente requerirá de añadir sudo y la ruta del entorno virtual delante del comando que lanza flask, quedando de la siguiente forma:
+sudo venv/bin/flask run --host=0.0.0.0 --reload --debug 
+(considerando que el nombre del entorno virtual sea venv)
+
+Esto es debido a que se utiliza una ruta absoluta: /app/uvl_git/{username} que requiere permisos de administrador. De esta forma el Work Item funcionará en local de forma totalmente correcta. Si no se ejecuta flask con permisos de administrador, no se podrá comprobar un correcto funcionamiento de las partes más importantes del Work Item, pese a que si funcionaría el resto de la aplicación sin problema alguno.
+Destacar que en la aplicación desplegada no ocurre ningún problema y su funcionamiento es totalmente correcto sin tener que realizar ninguna consideración previa como en este caso para lanzarlo en local.
+
+La segunda consideración a tener en cuenta es que debido a las restricciones de las OAuth applications de github, solo hay una URL disponible para que tu aplicación pueda sincronizarse con github, lo que significa que solo va a funcionar en local o en el despliegue según la URL que tengas añadida. La URL puede cambiarse tantas veces como se quiera y tiene un efecto inmediato por lo que no es un gran problema. Aquí dejo las instrucciones para cambiar la URL: 
+
+Paso previo: El día de la entrega se transferirá el ownership de esta OAuth application, por lo que desde EGCETSII se tendrá que aceptar, ya que github no permite hacer la transferencia sin que el destinatario acepte.
+
+1) Acceder a la organización EGCETSII
+2) Entrar en el apartado settings de la organización
+3) Dentro de developer settings, en OAuth apps, debería aparecer UVLHUB
+4) En homepage URL, añadir la URL. Debe asegurarse que termine en /gitlogin que es la ruta que redireccionará al logueo con github. 
+5) En Authorization callback URL, añadirá la misma URL pero esta vez que la ruta sea la del home de uvlhub
+
+Esto es un ejemplo de ruta para lanzarlo en localhost:
+
+Homepage URL: http://localhost:5000/gitlogin
+Authorization callback URL: [http://localhost:5000](http://localhost:5000/gitlogin)/

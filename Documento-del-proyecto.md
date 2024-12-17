@@ -17,11 +17,11 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[García de Tejada Delgado, José](https://github.com/JoseGTD) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
-[Graván Bru, Víctor](https://github.com/vicgrabru) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
-[Guedes Preciados, Daniel](https://github.com/Danguepre) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
-[Montalbán Martín, Raúl](https://github.com/raumonmar1) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
-[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 0 | 0 | 6 | 3 | Sync with github
+[García de Tejada Delgado, José](https://github.com/JoseGTD) | 0 | 22 | 1763 | 0 | 0 | Descripción breve del Work Item 
+[Graván Bru, Víctor](https://github.com/vicgrabru) | 0 | 42 | 786 | 6 | 0 | Descripción breve del Work Item 
+[Guedes Preciados, Daniel](https://github.com/Danguepre) | 0 | 12 | 853  | 0 | 0 | Descripción breve del Work Item 
+[Montalbán Martín, Raúl](https://github.com/raumonmar1) | 0 | 18 | 972 | 0 | 0 | Descripción breve del Work Item 
+[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 29 | 877 | 6 | 3 | Descripción breve del Work Item 
 **TOTAL** | 0 | 0 | 0 | 0 | 0 | Descripción breve 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)

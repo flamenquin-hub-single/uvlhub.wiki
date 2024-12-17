@@ -30,8 +30,29 @@ El proyecto UVLHub busca crear un repositorio centralizado para organizar y alma
 En este proyecto hemos implementado diversas mejoras en varios módulos del producto. Para ello, trabajamos mediante un fork del proyecto base de uvlhub, y a partir de este creamos un repositorio (flamenquin-hub-single) en el que colaboramos en equipo. Primero, definimos las tareas a realizar mediante issues, las asignamos entre los miembros del equipo y las organizamos en una plantilla de proyecto dentro de GitHub, indicando sus respectivos estados. Creamos las ramas según las normas establecidas para ello, y cada uno de nosotros trabajó en su rama asignada, realizando los cambios necesarios. Los commits se realizaron siguiendo la política de commits acordada. Tras realizar los cambios en la rama de trabajo, se fusionaron (merge) con la rama develop y, posteriormente, con la rama main, siempre después de que al menos dos miembros del equipo revisaran los commits y se actualizaba el estado de las issues. Finalmente, se hizo la release según la versión del producto.
 
 
-### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+## Descripción del sistema
+El sistema creado se especializa en gestionar y procesar datasets, brindando nuevas capacidades que mejoran la experiencia del usuario y aumentan la eficiencia en las operaciones. Estas son las nuevas funcionalidades incluidas:
+
+- Sincronizar con github: Los datasets y modelos podrán ser subidos desde uvlhub a github.
+- Subir, analizar y reparar UVL: Herramienta para subir, analizar y reparar los modelos UVL.
+- Filtros avanzados:
+- Descargar en diferentes formatos: Ahora los datasets podrán ser descargados en diferentes formatos.
+- Exportar dataset a bibtex: Los datasets podrán ser exportados a bibtex.
+
+Este sistema está diseñado con una arquitectura modular que organiza sus componentes en diferentes capas y subsistemas interconectados:
+
+- Capa de Backend: Esta capa está desarrollada en Python utilizando el framework Flask, que se encarga de exponer APIs RESTful para permitir la comunicación entre los distintos componentes del sistema. Además, maneja toda la lógica de negocio, asegurando que las solicitudes sean procesadas correctamente y se realicen las operaciones necesarias.
+
+- Base de Datos: Para el almacenamiento y gestión de datos, se utiliza MariaDB, un sistema de gestión de bases de datos relacional basado en MySQL. Esta base de datos se encarga de almacenar toda la información relevante para el sistema, garantizando un acceso rápido y eficiente.
+
+- Integraciones Externas: El sistema también interactúa con varias herramientas y servicios externos para ampliar su funcionalidad:
+
+    - Zenodo API: Facilita la gestión y carga de conjuntos de datos (datasets) en el repositorio Zenodo, permitiendo la integración y actualización de datos de manera sencilla.
+    - Flamapy: Esta herramienta se utiliza para el análisis y modelado de variabilidad, proporcionando un entorno para trabajar con configuraciones variables y modelos en sistemas complejos.
+    - Rosemary CLI: Es una herramienta de línea de comandos que permite interactuar con las APIs del sistema de manera directa, facilitando tareas de gestión y automatización.
+
+Esta arquitectura modular permite que cada componente del sistema se enfoque en tareas específicas, promoviendo la escalabilidad, mantenibilidad y flexibilidad en el desarrollo y operación del sistema.
+
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 

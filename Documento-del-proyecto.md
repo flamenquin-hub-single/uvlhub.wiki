@@ -25,9 +25,18 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 **TOTAL** | 0 | 123 | 5251 | 0 | 18 | Descripción breve 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-El proyecto UVLHub busca crear un repositorio centralizado para organizar y almacenar archivos con la extensión .uvl. Estos archivos contienen descripciones en el formato Universal Verification Language (UVL), que se utiliza para definir y verificar el comportamiento de los sistemas en desarrollo.
+El proyecto UVLHub tiene como objetivo principal la creación de un repositorio centralizado para organizar y gestionar archivos con extensión .uvl. Estos archivos, en formato Universal Verification Language (UVL), permiten definir y verificar el comportamiento de sistemas en desarrollo, facilitando su análisis, reparación y exportación.
 
-En este proyecto hemos implementado diversas mejoras en varios módulos del producto. Para ello, trabajamos mediante un fork del proyecto base de uvlhub, y a partir de este creamos un repositorio (flamenquin-hub-single) en el que colaboramos en equipo. Primero, definimos las tareas a realizar mediante issues, las asignamos entre los miembros del equipo y las organizamos en una plantilla de proyecto dentro de GitHub, indicando sus respectivos estados. Creamos las ramas según las normas establecidas para ello, y cada uno de nosotros trabajó en su rama asignada, realizando los cambios necesarios. Los commits se realizaron siguiendo la política de commits acordada. Tras realizar los cambios en la rama de trabajo, se fusionaron (merge) con la rama develop y, posteriormente, con la rama main, siempre después de que al menos dos miembros del equipo revisaran los commits y se actualizaba el estado de las issues. Finalmente, se hizo la release según la versión del producto.
+Entre las mejoras implementadas se destacan nuevas funcionalidades que optimizan la experiencia del usuario. Estas incluyen la sincronización con GitHub para subir datasets y modelos, una herramienta avanzada para analizar y reparar archivos UVL, la incorporación de filtros avanzados para mejorar la búsqueda, la descarga de datasets en múltiples formatos y la posibilidad de exportar datasets a BibTeX, integrándose así con herramientas de citación académica.
+
+La arquitectura del sistema está diseñada para ser modular, escalable y eficiente. El backend, desarrollado en Flask (Python), expone APIs RESTful que manejan la lógica de negocio. La base de datos se gestiona mediante MariaDB, garantizando un almacenamiento eficiente y rápido. Además, el sistema cuenta con integraciones externas clave, como Zenodo API para la gestión de datasets, Flamapy para análisis de variabilidad y Rosemary CLI, una herramienta que permite interactuar directamente con las APIs del sistema.
+
+El desarrollo del proyecto se organizó siguiendo metodologías ágiles mediante la gestión de issues en GitHub. Las tareas se clasificaron en estados claros (ToDo, In Progress, In Review, Done), permitiendo un seguimiento eficiente del progreso. Se aplicó un flujo de trabajo basado en ramas, donde main se utiliza para producción y develop para integración. Se adoptó la convención de conventional commits, y cada pull request fue revisada y aprobada por al menos dos miembros del equipo antes de ser integrada.
+
+En cuanto a calidad del software, se incorporaron pruebas automatizadas y se configuraron workflows en GitHub Actions para ejecutar pruebas unitarias y de cobertura, garantizando la estabilidad e integración continua del sistema.
+
+Como conclusión, el proyecto UVLHub ha logrado desarrollar un sistema robusto, eficiente y escalable para la gestión de archivos UVL. (COMPLETAR)
+
 
 
 ## Descripción del sistema

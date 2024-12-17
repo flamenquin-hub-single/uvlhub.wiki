@@ -11,7 +11,7 @@
 | [Graván Bru, Víctor](https://github.com/vicgrabru) | [1-10] |
 | [Guedes Preciados, Daniel](https://github.com/Danguepre) | [1-10] |
 | [Montalbán Martín, Raúl](https://github.com/raumonmar1) | [1-10] |
-| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | [1-10] |
+| [Ruiz Garrido, Javier](https://github.com/Javiruizg) | [1-10 |
 
 ### Indicadores del proyecto
 
@@ -21,7 +21,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Graván Bru, Víctor](https://github.com/vicgrabru) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
 [Guedes Preciados, Daniel](https://github.com/Danguepre) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
 [Montalbán Martín, Raúl](https://github.com/raumonmar1) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
-[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 0 | 0 | 0 | 0 | Descripción breve del Work Item 
+[Ruiz Garrido, Javier](https://github.com/Javiruizg) | 0 | 0 | 0 | 6 | 3 | Sync with github
 **TOTAL** | 0 | 0 | 0 | 0 | 0 | Descripción breve 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
@@ -54,8 +54,39 @@ Este sistema está diseñado con una arquitectura modular que organiza sus compo
 Esta arquitectura modular permite que cada componente del sistema se enfoque en tareas específicas, promoviendo la escalabilidad, mantenibilidad y flexibilidad en el desarrollo y operación del sistema.
 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+## Visión global del proceso de desarrollo
+
+Metodología y Organización del Trabajo
+Utilizamos Zenhub integrado con GitHub para organizar el flujo de trabajo, siguiendo un enfoque basado en un tablero Kanban. Las issues las clasificamos y gestionamos según la "Política de Issues", garantizando una estructura clara para identificar prioridades y estados. Los estados principales del tablero fueron:
+
+ToDo: Tareas programadas pero aún no iniciadas.
+In Progress: Tareas en desarrollo.
+In Review: Tareas en proceso de prueba y revisión.
+In develop: Tareas en la rama de desarrollo.
+Done: Tareas finalizadas y issues cerradas.
+
+### Gestión del Código y Control de Versiones
+Seguimos conventional commits y además usamos un workflow que compruebe la validez del mensaje de commit. Estas han sido las directrices a seguir por el equipo de desarrollo en cuanto a commits:
+- Los commits seguirán la estructura [feat/fix/docs/style/refactor/test/chore] (funcion): [descripción del commit]
+- Nunca hacer commit directamente a main, y solo hacer commit directo a develop cuando sea cambios pequeños que no afecten al codigo (commits tipo chore o docs)
+
+El versionado del repositorio principal siguió el formato X.Y.Z:
+
+X: nuevas funcionalidades o grandes cambios
+Y: aumenta cuando hay cambios menores en funcionalidad
+Z: aumenta cuando hay cambios menores, pero no cambia la funcionalidad
+
+
+### Pruebas e Integración Continua
+El proyecto incluyó nuevas pruebas automatizadas para garantizar la calidad del software, asegurando que en los workflows se ejecutarán las pruebas de cobertura además de las pruebas unitarias, añadiendo más información sobre la calidad del código y mejorando por tanto la integración continua.
+
+
+Herramientas Utilizadas
+Editor: Visual Studio Code.
+Automatización: Workflows de GitHub Actions.
+Despliegue: Render.
+Comunicación: WhatsApp y Discord.
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
